@@ -1,0 +1,18 @@
+# --- Secrets & local config: NEVER commit ---
+.claude/settings.local.json
+**/settings.local.json
+.env
+.env.*
+*.local
+*.pem
+*.key
+
+# --- OS / editor cruft ---
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# --- Node (if examples ever add deps) ---
+node_modules/
